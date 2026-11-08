@@ -18,7 +18,7 @@ window.SITE = {
   avatar: "94",
   eyebrow: "home.94me.fyi",
   name: "94me",
-  role: "A small family of websites by Sam and the kids.",
+  role: "A small family of websites by Sam and 94me lovers.",
   bio: "Every site here is plain HTML on GitHub Pages: free to host, easy to copy, and built to learn from.",
 
   links: [
