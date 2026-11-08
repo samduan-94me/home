@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>94me</title>
+  <meta name="description" content="94me.fyi: a directory of sites by Sam and the kids.">
+  <meta property="og:title" content="94me">
+  <meta property="og:description" content="A directory of 94me.fyi sites.">
+  <meta property="og:url" content="https://home.94me.fyi/">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://home.94me.fyi/">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f6b66'/><text x='32' y='43' font-family='Georgia' font-size='30' fill='white' text-anchor='middle'>94</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" id="brand" href="#top"></a>
+      <nav class="nav" id="nav" aria-label="Sections"></nav>
+      <div class="actions">
+        <button class="icon-btn" id="theme" type="button"></button>
+        <span id="chat"></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="top">
+    <section class="hero">
+      <div class="avatar" id="avatar"></div>
+      <div>
+        <p class="eyebrow" id="eyebrow"></p>
+        <h1 id="name"></h1>
+        <p class="role" id="role"></p>
+        <p class="bio" id="bio"></p>
+        <div class="links" id="links"></div>
+      </div>
+    </section>
+
+    <div class="filters" id="filters" role="toolbar" aria-label="Filter by tag"></div>
+    <div id="sections"></div>
+    <section class="contact" id="contact"></section>
+  </main>
+
+  <footer class="wrap">
+    <span id="footer-left"></span>
+    <span>Hosted free on GitHub Pages</span>
+  </footer>
+
+  <!-- Edit sites.js to change what's on this page -->
+  <script src="sites.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
