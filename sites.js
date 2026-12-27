@@ -42,8 +42,8 @@ window.SITE = {
       title: "Kids",
       intro: "Each kid builds their own page from the kid-home template.",
       items: [
-        { owner: "Kid", title: "Ryan", url: "https://ryan.94me.fyi/", note: "Bio, videos and shorts from the rsv5k YouTube channel.", emoji: "🎬", tags: ["Kids"] },
         { owner: "Kid", title: "Amy", url: "https://amy.94me.fyi/", note: "Free little games to play in your browser.", emoji: "🎮", tags: ["Kids"] },
+        { owner: "Kid", title: "Ryan", url: "https://ryan.94me.fyi/", note: "Bio, videos and shorts from the rsv5k YouTube channel.", emoji: "🎬", tags: ["Kids"] },
       ],
     },
     {
