@@ -30,11 +30,11 @@ window.SITE = {
 
   sections: [
     {
-      id: "people",
-      title: "People",
-      intro: "Personal sites.",
+      id: "features",
+      title: "Features",
+      intro: "Apps and tools on 94me.fyi.",
       items: [
-        { owner: "Sam", title: "Sam Duan", url: "https://samduan.94me.fyi/", note: "Projects, videos and how to reach me.", emoji: "SD", tags: ["Sam"] },
+        { owner: "App", title: "On Air", url: "https://onair.94me.fyi/", emoji: "🎙️", tags: ["Features"] },
       ],
     },
     {
@@ -47,11 +47,11 @@ window.SITE = {
       ],
     },
     {
-      id: "features",
-      title: "Features",
-      intro: "Apps and tools on 94me.fyi.",
+      id: "people",
+      title: "People",
+      intro: "Personal sites.",
       items: [
-        { owner: "App", title: "On Air", url: "https://onair.94me.fyi/", emoji: "🎙️", tags: ["Features"] },
+        { owner: "Sam", title: "Sam Duan", url: "https://samduan.94me.fyi/", note: "Projects, videos and how to reach me.", emoji: "SD", tags: ["Sam"] },
       ],
     },
     {
