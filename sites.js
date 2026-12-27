@@ -42,9 +42,16 @@ window.SITE = {
       title: "Kids",
       intro: "Each kid builds their own page from the kid-home template.",
       items: [
-        { owner: "Kid", title: "Kid A", url: "https://kida.94me.fyi/", note: "Games, videos and fun facts.", emoji: "🦊", status: "soon", tags: ["Kids"] },
-        { owner: "Kid", title: "Kid B", url: "https://kidb.94me.fyi/", note: "Coming soon.", emoji: "🚀", status: "soon", tags: ["Kids"] },
-        { owner: "Kid", title: "Kid X", url: "https://kidx.94me.fyi/", note: "Coming soon.", emoji: "🐱", status: "soon", tags: ["Kids"] },
+        { owner: "Kid", title: "Ryan", url: "https://ryan.94me.fyi/", note: "Bio, videos and shorts from the rsv5k YouTube channel.", emoji: "🎬", tags: ["Kids"] },
+        { owner: "Kid", title: "Amy", url: "https://amy.94me.fyi/", note: "Free little games to play in your browser.", emoji: "🎮", tags: ["Kids"] },
+      ],
+    },
+    {
+      id: "features",
+      title: "Features",
+      intro: "Apps and tools on 94me.fyi.",
+      items: [
+        { owner: "App", title: "On Air", url: "https://onair.94me.fyi/", emoji: "🎙️", tags: ["Features"] },
       ],
     },
     {
